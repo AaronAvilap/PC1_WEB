@@ -1,0 +1,38 @@
+{
+  "app": {
+    "name": "Plan to Eat"
+  },
+  "recipeBook": {
+    "title": "Recetario",
+    "loading": "Cargando recetas",
+    "unavailable": "El servicio de recetas no esta disponible en este momento.",
+    "empty": "No se encontraron recetas.",
+    "goToRecipe": "Ir a la receta",
+    "imageAlt": "Foto de la receta {title}",
+    "labels": {
+      "course": "Tipo de plato",
+      "cuisine": "Cocina",
+      "mainIngredient": "Ingrediente principal",
+      "prepTime": "Tiempo de preparacion",
+      "cookTime": "Tiempo de coccion",
+      "totalTime": "Tiempo total",
+      "servings": "Porciones",
+      "yield": "Rendimiento",
+      "calories": "Calorias",
+      "fat": "Grasa",
+      "cholesterol": "Colesterol",
+      "sodium": "Sodio",
+      "sugar": "Azucar",
+      "carbohydrate": "Carbohidratos",
+      "fiber": "Fibra",
+      "protein": "Proteina",
+      "source": "Fuente",
+      "nutrition": "Nutricion"
+    },
+    "minutes": "{count} min"
+  },
+  "footer": {
+    "copyright": "Copyright © 2026 Plan to Eat. Todos los derechos reservados.",
+    "developedBy": "Desarrollado por {developer}"
+  }
+}
